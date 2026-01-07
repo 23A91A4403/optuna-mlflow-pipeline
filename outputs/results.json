@@ -1,0 +1,17 @@
+{
+    "n_trials_completed": 200,
+    "n_trials_pruned": 0,
+    "best_cv_rmse": 45180.14027147636,
+    "test_rmse": 44953.82576020085,
+    "test_r2": 0.8457850576396926,
+    "best_params": {
+        "n_estimators": 290,
+        "max_depth": 10,
+        "learning_rate": 0.032870281728531334,
+        "subsample": 0.8473525222556182,
+        "colsample_bytree": 0.642231888852304,
+        "min_child_weight": 5,
+        "gamma": 0.145942746949112
+    },
+    "optimization_time_seconds": 860.7849729061127
+}

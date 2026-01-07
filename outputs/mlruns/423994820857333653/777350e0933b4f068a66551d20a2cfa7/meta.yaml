@@ -1,0 +1,14 @@
+artifact_uri: file:///app/outputs/mlruns/423994820857333653/777350e0933b4f068a66551d20a2cfa7/artifacts
+end_time: 1767530731955
+entry_point_name: ''
+experiment_id: '423994820857333653'
+lifecycle_stage: active
+run_id: 777350e0933b4f068a66551d20a2cfa7
+run_name: trial_133
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767530716340
+status: 3
+tags: []
+user_id: root

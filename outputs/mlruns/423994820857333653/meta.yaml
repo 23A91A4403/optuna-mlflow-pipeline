@@ -1,0 +1,6 @@
+artifact_location: file:///app/outputs/mlruns/423994820857333653
+creation_time: 1767527926138
+experiment_id: '423994820857333653'
+last_update_time: 1767527926138
+lifecycle_stage: active
+name: optuna-xgboost-optimization
